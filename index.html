@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>LUMIÈRE — Luxury Salon & Spa</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Syne:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#" class="logo">DREAMS<span>.</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#services" onclick="closeMenu()">Services</a></li>
+    <li><a href="#gallery" onclick="closeMenu()">Gallery</a></li>
+    <li><a href="#about" onclick="closeMenu()">About</a></li>
+    <li><a href="#testimonials" onclick="closeMenu()">Reviews</a></li>
+    <li><a href="#booking" class="nav-cta" onclick="closeMenu()">Book Now</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-noise"></div>
+  <div class="hero-circle hero-circle-1"></div>
+  <div class="hero-circle hero-circle-2"></div>
+  <div class="hero-circle hero-circle-3"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <div class="hero-badge-dot"></div>
+      <span>Mumbai's Premier Luxury Salon — Est. 2018</span>
+    </div>
+    <h1>Where Beauty<br>Meets <em>Artistry</em></h1>
+    <p class="hero-sub">Experience transformation at the intersection of science and elegance. Our master stylists craft your perfect look.</p>
+    <div class="hero-actions">
+      <a href="#booking" class="btn-primary"><span>Book Your Session</span></a>
+      <a href="#services" class="btn-ghost">
+        <span class="btn-ghost-line"></span>
+        Our Services
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-stats-mobile">
+    <div class="hero-stat">
+      <div class="hero-stat-num">12+</div>
+      <div class="hero-stat-label">Years Experience</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-num">4.9★</div>
+      <div class="hero-stat-label">Client Rating</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-num">8K+</div>
+      <div class="hero-stat-label">Happy Clients</div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-stat">
+      <div class="hero-stat-num">12+</div>
+      <div class="hero-stat-label">Years Experience</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-num">4.9★</div>
+      <div class="hero-stat-label">Client Rating</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-num">8K+</div>
+      <div class="hero-stat-label">Happy Clients</div>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span class="scroll-text">Scroll to explore</span>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-section">
+  <div class="marquee-track">
+    <div class="marquee-item">Hair Styling <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Skin Treatments <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Nail Art <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Bridal Packages <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Keratin Therapy <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Facial Spa <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Hair Colour <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Massage Therapy <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Hair Styling <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Skin Treatments <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Nail Art <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Bridal Packages <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Keratin Therapy <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Facial Spa <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Hair Colour <span class="marquee-dot"></span></div>
+    <div class="marquee-item">Massage Therapy <span class="marquee-dot"></span></div>
+  </div>
+</div>
+
+<!-- INTRO / ABOUT -->
+<section class="intro" id="about">
+  <div class="intro-left reveal">
+    <div class="intro-img-main">
+      <div class="intro-img-bg"><img src="https://vagazine.com/vaga_v3/wp-content/uploads/2026/01/messy-curly-flow-haircut.jpg" alt="salon"></div>
+      <div class="intro-img-pattern"></div>
+      <div class="intro-img-overlay">
+        <div class="intro-img-icon">✂️</div>
+      </div>
+    </div>
+    <div class="intro-img-float">
+      <div class="float-rating">4.9</div>
+      <div class="float-stars">★★★★★</div>
+      <div class="float-label">Google Reviews</div>
+    </div>
+  </div>
+  <div class="intro-right reveal reveal-delay-2">
+    <div class="intro-eyebrow">About Lumière</div>
+    <h2>Crafted for<br>Those Who <em>Deserve</em><br>the Best</h2>
+    <p>We believe beauty is personal. Since 2018, our team of internationally trained stylists have been creating bespoke experiences tailored to each client's unique identity and lifestyle.</p>
+    <div class="intro-features">
+      <div class="feature-item">
+        <div class="feature-icon">🌿</div>
+        <div class="feature-text">
+          <strong>Organic Products</strong>
+          <span>100% cruelty-free, luxury brands</span>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">👑</div>
+        <div class="feature-text">
+          <strong>Expert Stylists</strong>
+          <span>Internationally certified team</span>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">✨</div>
+        <div class="feature-text">
+          <strong>Personalized Care</strong>
+          <span>Tailored to your unique needs</span>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🏆</div>
+        <div class="feature-text">
+          <strong>Award Winning</strong>
+          <span>Best salon Mumbai 2023 & 2024</span>
+        </div>
+      </div>
+    </div>
+    <a href="#booking" class="btn-primary" style="display:inline-block;color:var(--champagne);text-decoration:none;">
+      <span>Book a Consultation</span>
+    </a>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-header reveal">
+    <div>
+      <div class="section-eyebrow">What We Offer</div>
+      <div class="section-title">Our <em>Signature</em><br>Services</div>
+    </div>
+    <a href="#" class="section-link">View All Services →</a>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card reveal reveal-delay-1">
+      <div class="service-num">01</div>
+      <span class="service-icon">💇‍♀️</span>
+      <div class="service-name">Hair Styling & Cutting</div>
+      <div class="service-desc">From precision cuts to avant-garde styles, our master stylists sculpt your perfect look with unmatched skill.</div>
+      <div class="service-price">
+        <div>
+          <div class="price-from">Starting From</div>
+          <div class="price-val">₹1,200</div>
+        </div>
+        <div class="service-arrow">→</div>
+      </div>
+    </div>
+    <div class="service-card reveal reveal-delay-2">
+      <div class="service-num">02</div>
+      <span class="service-icon">🎨</span>
+      <div class="service-name">Colour & Highlights</div>
+      <div class="service-desc">Balayage, ombre, global colour — our colourists blend artistry with chemistry for stunning, long-lasting results.</div>
+      <div class="service-price">
+        <div>
+          <div class="price-from">Starting From</div>
+          <div class="price-val">₹2,500</div>
+        </div>
+        <div class="service-arrow">→</div>
+      </div>
+    </div>
+    <div class="service-card reveal reveal-delay-3">
+      <div class="service-num">03</div>
+      <span class="service-icon">✨</span>
+      <div class="service-name">Luxury Facial Spa</div>
+      <div class="service-desc">Rejuvenating treatments using premium serums and techniques to restore your skin's natural radiance and glow.</div>
+      <div class="service-price">
+        <div>
+          <div class="price-from">Starting From</div>
+          <div class="price-val">₹1,800</div>
+        </div>
+        <div class="service-arrow">→</div>
+      </div>
+    </div>
+    <div class="service-card reveal reveal-delay-1">
+      <div class="service-num">04</div>
+      <span class="service-icon">💅</span>
+      <div class="service-name">Nail Art & Manicure</div>
+      <div class="service-desc">From classic French tips to intricate nail art — we turn your nails into tiny masterpieces.</div>
+      <div class="service-price">
+        <div>
+          <div class="price-from">Starting From</div>
+          <div class="price-val">₹800</div>
+        </div>
+        <div class="service-arrow">→</div>
+      </div>
+    </div>
+    <div class="service-card reveal reveal-delay-2">
+      <div class="service-num">05</div>
+      <span class="service-icon">👰</span>
+      <div class="service-name">Bridal Package</div>
+      <div class="service-desc">Complete bridal makeover with hair, makeup, skin prep, and trial sessions for your perfect wedding day look.</div>
+      <div class="service-price">
+        <div>
+          <div class="price-from">Starting From</div>
+          <div class="price-val">₹15,000</div>
+        </div>
+        <div class="service-arrow">→</div>
+      </div>
+    </div>
+    <div class="service-card reveal reveal-delay-3">
+      <div class="service-num">06</div>
+      <span class="service-icon">🌊</span>
+      <div class="service-name">Keratin Therapy</div>
+      <div class="service-desc">Frizz-free, smooth, and shiny hair with our professional keratin smoothing treatments lasting up to 6 months.</div>
+      <div class="service-price">
+        <div>
+          <div class="price-from">Starting From</div>
+          <div class="price-val">₹4,500</div>
+        </div>
+        <div class="service-arrow">→</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="reveal">
+    <div class="section-eyebrow" style="color:var(--gold);">Our Work</div>
+    <div class="section-title" style="color:var(--forest);">A Glimpse of<br><em>Our Artistry</em></div>
+  </div>
+
+  <div class="gallery-grid reveal">
+    <div class="gallery-item gi-tall">
+      <div class="gallery-bg gi-1"><img src="https://static.vecteezy.com/system/resources/thumbnails/069/593/249/small_2x/glamorous-chestnut-colored-wavy-hair-with-a-glossy-finish-on-a-woman-with-a-soft-makeup-look-photo.jpg" alt="Hair Colour"></div>
+      <div class="gallery-item-pattern"></div>
+      <div class="gallery-label">Hair Colour</div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-bg gi-2"><img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?q=80&w=800" alt="Nail Art"></div>
+      <div class="gallery-label" style="color:rgba(16,44,38,0.8)">Nail Art</div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-bg gi-3"><img src="https://images.openai.com/static-rsc-4/vNqT8xt78WgIaUMXE4Lyr1Y0AAry0_QGlrohOXZeHoL73djTMs_eQmB4SanrAHwM2OGbH52GzFUv0V2qQvZ_gEPa2i4JJAt9_LcnhNcWrlHZHRXWn5pYh6VrCIDXhJpeMxfm-AviAfo4raYLOBv1bdys29CdcpaCnAE-CG5qo4E?purpose=inline" alt="Facial Glow"></div>
+      <div class="gallery-item-pattern"></div>
+      <div class="gallery-label">Facial Glow</div>
+    </div>
+    <div class="gallery-item gi-wide">
+      <div class="gallery-bg gi-4"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=800" alt="Bridal"></div>
+      <div class="gallery-label" style="color:rgba(16,44,38,0.8)">Bridal Look</div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-bg gi-5"><img src="https://images.openai.com/static-rsc-4/1ROT2pQwg-1ubdJxwZtPocrvahXBJv5K-vMOxnBUjrGowJ7QB2zLNRHMqLYXJgPXU6PS4iXyZobVXpWPGKm38GHc9gkAJaYwXwoK0GxuYVx9qD3zX0RePGp6JsbDqhNLVokeF37WKjuCaCfNPzU4Q5YhY6yJ56hGCjKyakwwZDrERA3pLJPvQ2ml4Bwrtj7t?purpose=inline" alt="Keratin"></div>
+      <div class="gallery-item-pattern"></div>
+      <div class="gallery-label">Keratin Smooth</div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process">
+  <div class="reveal">
+    <div class="section-eyebrow">How It Works</div>
+    <div class="section-title">Your Journey to <em>Beautiful</em></div>
+  </div>
+  <div class="process-steps">
+    <div class="process-step reveal reveal-delay-1">
+      <div class="step-num">01</div>
+      <div class="step-title">Book Online</div>
+      <div class="step-desc">Choose your service, stylist, and preferred time slot in under 2 minutes.</div>
+    </div>
+    <div class="process-step reveal reveal-delay-2">
+      <div class="step-num">02</div>
+      <div class="step-title">Consultation</div>
+      <div class="step-desc">Your stylist discusses your vision, hair type, and lifestyle to craft the perfect plan.</div>
+    </div>
+    <div class="process-step reveal reveal-delay-3">
+      <div class="step-num">03</div>
+      <div class="step-title">The Experience</div>
+      <div class="step-desc">Relax as our experts work their magic with premium products and techniques.</div>
+    </div>
+    <div class="process-step reveal reveal-delay-3">
+      <div class="step-num">04</div>
+      <div class="step-title">Walk Out Radiant</div>
+      <div class="step-desc">Leave feeling transformed with personalized aftercare tips for lasting results.</div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="section-header reveal">
+    <div>
+      <div class="section-eyebrow" style="color:var(--gold);">Client Love</div>
+      <div class="section-title" style="color:var(--forest);">What They <em>Say</em></div>
+    </div>
+  </div>
+
+  <div class="testimonial-track reveal">
+    <div class="testimonial-card">
+      <div class="testimonial-quote">"</div>
+      <div class="testimonial-text">Lumière completely transformed my look for my wedding. The bridal package was absolutely worth every rupee — I felt like royalty.</div>
+      <div class="testimonial-author">
+        <div class="author-avatar">👩</div>
+        <div>
+          <div class="author-name">Priya Mehta</div>
+          <div class="author-title">Bride, November 2024</div>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-quote">"</div>
+      <div class="testimonial-text">I've been coming here for 3 years. The keratin treatment they do is unmatched anywhere in Mumbai. My hair has never felt so silky!</div>
+      <div class="testimonial-author">
+        <div class="author-avatar">👩‍🦱</div>
+        <div>
+          <div class="author-name">Sneha Kapoor</div>
+          <div class="author-title">Regular Client</div>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-quote">"</div>
+      <div class="testimonial-text">The balayage they did for me was exactly what I showed on Pinterest. Their attention to detail and precision is truly professional.</div>
+      <div class="testimonial-author">
+        <div class="author-avatar">👱‍♀️</div>
+        <div>
+          <div class="author-name">Aisha Sharma</div>
+          <div class="author-title">Content Creator</div>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-quote">"</div>
+      <div class="testimonial-text">The ambiance, the service, the results — everything is 5 stars. Lumière is the only salon I trust with my hair. Period.</div>
+      <div class="testimonial-author">
+        <div class="author-avatar">🧕</div>
+        <div>
+          <div class="author-name">Fatima Khan</div>
+          <div class="author-title">Business Executive</div>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING CTA -->
+<section class="booking" id="booking">
+  <div class="booking-content reveal">
+    <div class="section-eyebrow" style="justify-content:center;color:var(--gold);">Ready?</div>
+    <h2>Book Your<br><em>Transformation</em></h2>
+    <p>Join thousands of clients who trust Lumière for their beauty needs. Your perfect look is just one appointment away.</p>
+    <div class="booking-actions">
+      <a href="tel:+919876543210" class="btn-champagne">📞 Call Us Now</a>
+      <a href="https://wa.me/919876543210" class="btn-outline-champagne">💬 WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="#" class="logo">LUMIÈRE<span style="color:var(--gold)">.</span></a>
+      <p>Mumbai's award-winning luxury salon and spa. Crafting beauty experiences since 2018.</p>
+      <div class="footer-social">
+        <a href="#" class="social-btn">📸</a>
+        <a href="#" class="social-btn">🎵</a>
+        <a href="#" class="social-btn">📘</a>
+        <a href="#" class="social-btn">💼</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Hair Styling</a></li>
+        <li><a href="#">Colour & Highlights</a></li>
+        <li><a href="#">Facial Spa</a></li>
+        <li><a href="#">Nail Art</a></li>
+        <li><a href="#">Bridal Package</a></li>
+        <li><a href="#">Keratin Therapy</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Salon</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Our Team</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Reviews</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="#">📍 Bandra West, Mumbai</a></li>
+        <li><a href="#">📞 +91 98765 43210</a></li>
+        <li><a href="#">✉️ hello@dreams.in</a></li>
+        <li><a href="#">🕐 Mon-Sat: 10am-8pm</a></li>
+        <li><a href="#">🕐 Sun: 11am-6pm</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Lumière Salon & Spa. All rights reserved.</p>
+    <p>Designed with ♥ — Deep Forest & Champagne</p>
+  </div>
+</footer>
+
+<script>
+  /* ---- Custom Cursor ---- */
+  const cursor = document.getElementById('cursor');
+  const ring   = document.getElementById('cursorRing');
+  let mouseX = 0, mouseY = 0, ringX = 0, ringY = 0;
+
+  if (window.matchMedia('(pointer: fine)').matches) {
+    document.addEventListener('mousemove', e => {
+      mouseX = e.clientX; mouseY = e.clientY;
+      cursor.style.left = mouseX - 6 + 'px';
+      cursor.style.top  = mouseY - 6 + 'px';
+    });
+    (function animateRing() {
+      ringX += (mouseX - ringX - 20) * 0.12;
+      ringY += (mouseY - ringY - 20) * 0.12;
+      ring.style.left = ringX + 'px';
+      ring.style.top  = ringY + 'px';
+      requestAnimationFrame(animateRing);
+    })();
+    document.querySelectorAll('a, button').forEach(el => {
+      el.addEventListener('mouseenter', () => { cursor.style.transform='scale(2)'; ring.style.transform='scale(1.5)'; ring.style.opacity='0.2'; });
+      el.addEventListener('mouseleave', () => { cursor.style.transform='scale(1)'; ring.style.transform='scale(1)';   ring.style.opacity='0.5'; });
+    });
+  }
+
+  /* ---- Hamburger Menu ---- */
+  const hamburger = document.getElementById('hamburger');
+  const navLinks  = document.getElementById('navLinks');
+
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    navLinks.classList.toggle('open');
+    document.body.classList.toggle('menu-open');
+  });
+
+  function closeMenu() {
+    hamburger.classList.remove('open');
+    navLinks.classList.remove('open');
+    document.body.classList.remove('menu-open');
+  }
+
+  /* ---- Nav Scroll ---- */
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  /* ---- Scroll Reveal ---- */
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  /* ---- Smooth Scroll ---- */
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    });
+  });
+</script>
+</body>
+</html>
